@@ -46,7 +46,7 @@ export const FOCUS_AREAS = [
 export const EXPERIENCE = [
 {
     title: "Software Engineering Intern",
-    org: "WSO2 (Pvt) Ltd",
+    org: " Choreo Labs (WSO2)",
     year: "2026",
     points: [
     "Built the Audit module of WSO2's Governance, Risk & Compliance (GRC) platform from scratch to production deployment, delivering a fully functional platform now used in real-world workflows.",
@@ -387,6 +387,12 @@ export const EDUCATION = [
 ];
 
 export const CERTIFICATIONS = [
+ {
+    title: "Agentic AI, Security, Governance & Operations",
+    issuer: "Microsoft",
+    year: "2026",
+    href: "https://coursera.org/share/cb7aabcc94ba10bd7a5217408d648b0d",
+  },
   {
     title: "WSO2 Certified Identity Server Developer - V7",
     issuer: "WSO2",
