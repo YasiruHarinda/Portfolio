@@ -345,6 +345,19 @@ export const PROJECTS = [
       "Built the whole solution solo in 24 hours as a hybrid: AI models only read images and messages (16 vision + ~30 text calls), and deterministic code does all the money maths, plan ranking and safety checks, so every output row is verified. Scored 87.3% on the solved samples and 95%+ on an LLM judge for explanation quality.",
     highlights: ["87.3% composite score on the solved samples"],
   },
+  {
+    title: "Loop Ready - Interview Prep Bank",
+    year: "2026",
+    type: "Personal Project",
+    categories: ["Full-stack"],
+    image: "/images/projects/interview-prep.svg",
+    links: [{ label: "GitHub", href: "https://github.com/YasiruHarinda/interview-prep-bank" }],
+    tech: ["Node.js", "JavaScript", "Python 3", "Pyodide", "Markdown", "HTML / CSS"],
+    description:
+      "An interview question and answer bank for four tracks: Software Engineering, AI Engineering, DevOps Engineering and Algorithms. Each question has a spoken \"Say this\" answer, a one-line hook, deep dives, follow-ups and common traps, tagged by level. Algorithm problems are grouped by pattern (two pointers, sliding window, trees, graphs, DP and more), each with a Python solution, complexity and edge cases. It runs fully offline as a single HTML file.",
+    role:
+      "Designed and built it end to end: a Node.js build script that turns Markdown content into a single-file app, Got it / Review again progress saved in the browser, and an in-browser test page that runs every Python solution against hidden tests with Pyodide.",
+  },
 ];
 
 export const TECH_STACK = [
